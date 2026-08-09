@@ -1,5 +1,7 @@
 # Use Case: Synthetic Data Generation
 
+**YouTube walkthrough:** [Synthetic Data Generation — System Design #Shorts](https://youtu.be/QtrOAL-p-bo)
+
 **Design doc:** [docs/DESIGN.md](./docs/DESIGN.md) — architecture, patterns, and why.
 
 
@@ -46,6 +48,9 @@ Seed prompts → teacher generate → validate/filter
 
 
 ## Design walkthrough (opens on GitHub)
+
+> **Watch on YouTube:** [Synthetic Data Generation — System Design #Shorts](https://youtu.be/QtrOAL-p-bo)
+
 
 ![Design overview](docs/video/design-overview.gif)
 
